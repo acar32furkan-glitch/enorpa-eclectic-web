@@ -210,6 +210,17 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
+      {/* Demo uyarısı (16 Ara 2026): bu adres talep edilmemiş bir tasarım demosu; Enorpa'nın resmî sitesi değil */}
+      {showPublicWidgets && (
+        <div role="note" className="bg-navy-dark text-white text-center text-xs md:text-sm px-4 py-2">
+          {location.pathname.startsWith("/en")
+            ? "This is a design demo, not Enorpa's official website. Forms here do not reach Enorpa. Official site: "
+            : location.pathname.startsWith("/ru")
+              ? "Это демонстрационный дизайн, а не официальный сайт Enorpa. Формы здесь не доходят до Enorpa. Официальный сайт: "
+              : "Bu bir tasarım demosudur, Enorpa'nın resmî sitesi değildir. Buradaki formlar Enorpa'ya ulaşmaz. Resmî site: "}
+          <a href="https://enorpa.com" className="text-orange underline hover:no-underline">enorpa.com</a>
+        </div>
+      )}
       <main><Outlet /></main>
 
       {/* Cookie Consent Banner */}
