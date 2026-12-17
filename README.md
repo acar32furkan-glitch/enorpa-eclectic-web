@@ -1,5 +1,7 @@
 # Enorpa Enerji — Kurumsal Web Sitesi
 
+> **Not:** Bu bir tasarım demosudur, Enorpa'nın talebiyle yapılmadı ve Enorpa'nın resmî sitesi değildir. Formlar Enorpa'ya ulaşmaz. Resmî site: https://enorpa.com
+
 Endüstriyel ısıtma sistemleri üreticisi **Enorpa Enerji** için geliştirilmiş, çok dilli (TR/EN/RU), SEO odaklı kurumsal web sitesi ve içerik yönetim paneli.
 
 > Eski WordPress altyapısından modern SSR mimarisine taşınmıştır. Mevcut SEO otoritesini korumak için 301 yönlendirme altyapısı, dinamik meta etiketleri ve yapısal veri (JSON-LD) desteği içerir.
